@@ -1,0 +1,32 @@
+Credits / ライセンス表記
+
+3D models
+- "Traffic Cone" by hinndia (2024), CC BY 4.0
+  https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/TrafficCone
+  Changed: mesh simplified; textures recompressed.
+
+Code
+- three.js r170, MIT License (see vendor/three-LICENSE.txt).
+
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+- Rapier 3D physics (@dimforge/rapier3d-compat 0.21.0), Apache License 2.0 (see vendor/rapier-LICENSE.txt).
+
+Photo textures, sky and scanned models (region packs, assets/r1/) — Poly Haven, CC0 (public domain), https://polyhaven.com
+- Textures: asphalt_02, aerial_grass_rock, gravelly_sand, dry_riverbed_rock, rusty_corrugated_iron
+- Sky: kloofendal_48d_partly_cloudy_puresky
+- Models: Barrel_01, cardboard_box_01, namaqualand_boulder_02, namaqualand_boulder_03, quiver_tree_02, wild_rooibos_bush, dead_tree_trunk_02,
+  old_tyre, rusted_wheel_rim_01, metal_jerrycan, wooden_crate_01, metal_toolbox, propane_tank
+  Changed: meshes simplified; textures resized and recompressed; sky tone-mapped.
+- Land pack (assets/land/): textures weathered_brown_planks, mud_cracked_dry_riverbed_002; sky kloppenheim_06; models namaqualand_cliff_01, namaqualand_cliff_02 (same changes)
+- Snow pack (assets/snow/): textures snow_02, rock_face_04, pine_bark; skies winter_sky, winter_lake_01, syferfontein_0d_clear_puresky (same changes; the skies turned to face each stage's way). The ice, the fir boughs, the night sky and the northern lights were drawn for this game
+- Volcano pack (assets/volcano/): textures forrest_ground_01, forest_ground_06, damp_sand, rock_boulder_cracked, rock_face_03, palm_bark; skies sunflowers_puresky, belfast_sunset_puresky, qwantani_dusk_2_puresky; model calathea_orbifolia_01 (same changes; the skies turned to face each stage's way). The lava, waves, ferns and leaves are made for this game.
+- City pack (assets/city/): textures asphalt_04, asphalt_06, large_floor_tiles_02, cobblestone_floor_08, painted_plaster_wall, brick_wall_10,
+  clay_roof_tiles_02, painted_metal_shutter; skies qwantani_dusk_2_puresky, kloppenheim_07_puresky, qwantani_dawn_puresky; models fire_hydrant,
+  covered_car, CoffeeCart_01, outdoor_table_chair_set_01, metal_trash_can, street_lamp_01 (same changes). The houses, signs, traffic, trees and the
+  tower were made for this game in code.
+- Space pack (assets/space/): textures wood_planks, grass_ground, moon_dusted_01, moon_04, marble_cliff_01, metal_plate; skies wasteland_clouds_puresky,
+  syferfontein_18d_clear_puresky (same changes). The clouds, the stars, the Earth and the moon in the sky, balloons, airships, the moon base, crystals,
+  planets and the rocket were made for this game in code.
+
+The inventor (assets/driver/): body, bones and weights from MakeHuman's base mesh and targets (makehumancommunity/makehuman,
+assets released under CC0), dressed and posed for this game. Cloth photographs: Poly Haven "fabric_leather_02" and "denim_fabric" (CC0).

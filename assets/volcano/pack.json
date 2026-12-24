@@ -1,0 +1,73 @@
+{
+ "id": "volcano",
+ "sky": {
+  "file": "day_sky.webp",
+  "env": "day_env.webp",
+  "sun": {
+   "u": 0.6011,
+   "el": 44
+  }
+ },
+ "skies": {
+  "dusk": {
+   "file": "dusk_sky.webp",
+   "env": "dusk_env.webp",
+   "sun": {
+    "u": 0.6431,
+    "el": 8
+   }
+  },
+  "dawn": {
+   "file": "dawn_sky.webp",
+   "env": "dawn_env.webp",
+   "sun": {
+    "u": 0.5884,
+    "el": 12
+   }
+  }
+ },
+ "tex": {
+  "leaf": {
+   "diff": "leaf_diff.webp",
+   "nor": "leaf_nor.webp"
+  },
+  "earth": {
+   "diff": "earth_diff.webp",
+   "nor": "earth_nor.webp"
+  },
+  "sand": {
+   "diff": "sand_diff.webp",
+   "nor": "sand_nor.webp"
+  },
+  "crust": {
+   "diff": "crust_diff.webp",
+   "nor": "crust_nor.webp"
+  },
+  "rock": {
+   "diff": "rock_diff.webp",
+   "nor": "rock_nor.webp"
+  },
+  "bark": {
+   "diff": "bark_diff.webp",
+   "nor": "bark_nor.webp"
+  },
+  "lava": {
+   "diff": "lava_diff.webp",
+   "nor": "lava_nor.webp"
+  },
+  "weathered_brown_planks": {
+   "diff": "../land/weathered_brown_planks_diff.webp",
+   "nor": "../land/weathered_brown_planks_nor.webp",
+   "arm": "../land/weathered_brown_planks_arm.webp"
+  }
+ },
+ "img": {
+  "frond": "frond.webp",
+  "leaves": "leaves.webp"
+ },
+ "models": {
+  "calathea_orbifolia_01": "calathea_orbifolia_01.json",
+  "namaqualand_boulder_02": "../r1/namaqualand_boulder_02.json",
+  "Barrel_01": "../r1/Barrel_01.json"
+ }
+}

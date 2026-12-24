@@ -1,0 +1,74 @@
+{
+ "id": "city",
+ "sky": {
+  "file": "dusk_sky.webp",
+  "env": "dusk_env.webp",
+  "sun": {
+   "u": 0.5884,
+   "el": 19.7
+  }
+ },
+ "tex": {
+  "asphalt": {
+   "diff": "asphalt_diff.webp",
+   "nor": "asphalt_nor.webp"
+  },
+  "paving": {
+   "diff": "paving_diff.webp",
+   "nor": "paving_nor.webp"
+  },
+  "cobble": {
+   "diff": "cobble_diff.webp",
+   "nor": "cobble_nor.webp"
+  },
+  "concrete": {
+   "diff": "concrete_diff.webp",
+   "nor": "concrete_nor.webp"
+  },
+  "plaster": {
+   "diff": "plaster_diff.webp",
+   "nor": "plaster_nor.webp"
+  },
+  "brick": {
+   "diff": "brick_diff.webp",
+   "nor": "brick_nor.webp"
+  },
+  "roof": {
+   "diff": "roof_diff.webp",
+   "nor": "roof_nor.webp"
+  },
+  "shutter": {
+   "diff": "shutter_diff.webp",
+   "nor": "shutter_nor.webp"
+  }
+ },
+ "models": {
+  "fire_hydrant": "fire_hydrant.json",
+  "covered_car": "covered_car.json",
+  "CoffeeCart_01": "CoffeeCart_01.json",
+  "outdoor_table_chair_set_01": "outdoor_table_chair_set_01.json",
+  "metal_trash_can": "metal_trash_can.json",
+  "street_lamp_01": "street_lamp_01.json"
+ },
+ "img": {
+  "leaves": "leaves.webp"
+ },
+ "skies": {
+  "rain": {
+   "file": "rain_sky.webp",
+   "env": "rain_env.webp",
+   "sun": {
+    "u": 0.6128,
+    "el": 39.7
+   }
+  },
+  "dawn": {
+   "file": "dawn_sky.webp",
+   "env": "dawn_env.webp",
+   "sun": {
+    "u": 0.5957,
+    "el": 12.5
+   }
+  }
+ }
+}

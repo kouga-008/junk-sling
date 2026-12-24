@@ -1,0 +1,51 @@
+{
+ "id": "space",
+ "sky": {
+  "file": "sunrise_sky.webp",
+  "env": "sunrise_env.webp",
+  "sun": {
+   "u": 0.5986,
+   "el": 17.2
+  }
+ },
+ "tex": {
+  "planks": {
+   "diff": "planks_diff.webp",
+   "nor": "planks_nor.webp"
+  },
+  "grass": {
+   "diff": "grass_diff.webp",
+   "nor": "grass_nor.webp"
+  },
+  "dust": {
+   "diff": "dust_diff.webp",
+   "nor": "dust_nor.webp"
+  },
+  "regolith": {
+   "diff": "regolith_diff.webp",
+   "nor": "regolith_nor.webp"
+  },
+  "rock": {
+   "diff": "rock_diff.webp",
+   "nor": "rock_nor.webp"
+  },
+  "steel": {
+   "diff": "steel_diff.webp",
+   "nor": "steel_nor.webp"
+  }
+ },
+ "models": {},
+ "img": {
+  "leaves": "leaves.webp"
+ },
+ "skies": {
+  "day": {
+   "file": "day_sky.webp",
+   "env": "day_env.webp",
+   "sun": {
+    "u": 0.5977,
+    "el": 21.1
+   }
+  }
+ }
+}

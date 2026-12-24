@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Junk Sling</title>
+<meta name="description" content="Pull back, let go: fling a car built from junk, all the way to a rocket. One finger, no words.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f80d8'/%3E%3Cpath d='M9 6v7q0 6 7 6t7-6V6M16 19v9' fill='none' stroke='%23b5713a' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='12' r='4' fill='%23ffd23f'/%3E%3C/svg%3E">
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#9cc7ec;overscroll-behavior:none}
+body{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+canvas{position:fixed;left:0;top:0;display:block;touch-action:none}
+#hud{z-index:2}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="hud"></canvas>
+<script type="module" src="./game.js"></script>
+</body>
+</html>

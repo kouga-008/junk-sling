@@ -1,0 +1,58 @@
+{
+ "id": "snow",
+ "sky": {
+  "file": "day_sky.webp",
+  "env": "day_env.webp",
+  "sun": {
+   "u": 0.8066,
+   "el": 19
+  }
+ },
+ "skies": {
+  "dusk": {
+   "file": "dusk_sky.webp",
+   "env": "dusk_env.webp",
+   "sun": {
+    "u": 0.5562,
+    "el": 9
+   }
+  },
+  "dawn": {
+   "file": "dawn_sky.webp",
+   "env": "dawn_env.webp",
+   "sun": {
+    "u": 0.5928,
+    "el": 5
+   }
+  }
+ },
+ "tex": {
+  "snow": {
+   "diff": "snow_diff.webp",
+   "nor": "snow_nor.webp"
+  },
+  "rock": {
+   "diff": "rock_diff.webp",
+   "nor": "rock_nor.webp"
+  },
+  "ice": {
+   "diff": "ice_diff.webp",
+   "nor": "ice_nor.webp"
+  },
+  "bark": {
+   "diff": "bark_diff.webp",
+   "nor": "bark_nor.webp"
+  },
+  "weathered_brown_planks": {
+   "diff": "../land/weathered_brown_planks_diff.webp",
+   "nor": "../land/weathered_brown_planks_nor.webp",
+   "arm": "../land/weathered_brown_planks_arm.webp"
+  }
+ },
+ "img": {
+  "fir": "fir.webp"
+ },
+ "models": {
+  "Barrel_01": "../r1/Barrel_01.json"
+ }
+}

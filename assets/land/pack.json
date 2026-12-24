@@ -1,0 +1,27 @@
+{
+ "id": "land",
+ "sky": {
+  "file": "klop_sky.webp",
+  "env": "klop_env.webp",
+  "sun": {
+   "u": 0.6118,
+   "el": 4.7
+  }
+ },
+ "tex": {
+  "weathered_brown_planks": {
+   "diff": "weathered_brown_planks_diff.webp",
+   "nor": "weathered_brown_planks_nor.webp",
+   "arm": "weathered_brown_planks_arm.webp"
+  },
+  "mud_cracked_dry_riverbed_002": {
+   "diff": "mud_cracked_dry_riverbed_002_diff.webp",
+   "nor": "mud_cracked_dry_riverbed_002_nor.webp",
+   "arm": "mud_cracked_dry_riverbed_002_arm.webp"
+  }
+ },
+ "models": {
+  "namaqualand_cliff_02": "namaqualand_cliff_02.json",
+  "namaqualand_cliff_01": "namaqualand_cliff_01.json"
+ }
+}
